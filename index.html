@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legends of the Wulin Dice Roller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Legends of the Wulin Dice Roller</h1>
+    <div class="controls">
+        <label for="lakeSize">Lake Size:</label>
+        <input type="number" id="lakeSize" value="7" min="1">
+        <label for="rank">Rank:</label>
+        <input type="number" id="rank" value="2" min="1">
+        <button onclick="rollDice()">Roll Dice</button>
+    </div>
+    <div id="results"></div>
+    <div id="sets"></div>
+    <div id="river"></div>
+    <script src="script.js"></script>
+</body>
+</html>

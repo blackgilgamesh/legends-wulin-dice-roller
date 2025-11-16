@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+.controls {
+    margin-bottom: 20px;
+}
+#results, #sets, #river {
+    margin-top: 15px;
+    font-size: 18px;
+}
+.die {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    width: 40px;
+}
+button {
+    margin: 5px;
+    padding: 8px 12px;
+}
